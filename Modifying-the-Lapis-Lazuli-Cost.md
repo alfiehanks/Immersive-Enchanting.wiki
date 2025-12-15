@@ -1,3 +1,4 @@
+## Folder Structure
 By default, Immersive Enchanting uses 1 lapis lazuli per enchantment as well as the enchantment cost, reflecting Vanilla behaviour.
 
 If you would like to change this cost, you can do so by adding an extra file `lapis_cost.json` to your data pack.
