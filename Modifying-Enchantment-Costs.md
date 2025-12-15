@@ -4,7 +4,7 @@ Immersive Enchanting uses data packs to modify enchantment costs. It is recommen
 
 If you're like me and you'd rather just get stuck in and edit a template, here is a data pack that contains all the default enchantment costs for all the vanilla recipes:
 
-* [Enchantment Cost Data Pack 1.20.1.zip](https://github.com/userattachments/files/24177123/Enchantment.Cost.Data.Pack.1.20.1.zip)
+* [Enchantment Cost Data Pack 1.20.1.zip](https://github.com/user-attachments/files/24177134/Enchantment.Cost.Data.Pack.1.20.1.zip)
 * [Enchantment Cost Data Pack 1.21.1.zip](https://github.com/user-attachments/files/24177095/Enchantment.Cost.Data.Pack.zip).
 
 
