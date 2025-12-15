@@ -6,4 +6,4 @@ Slowly moving over to GitHub from [fandom](https://immersive-enchanting.fandom.c
 If you require more help with setting up any part of the mod, please [join the Discord](https://discord.com/invite/fgwBKNhWhe) to get support.
 
 * [[Modifying Enchantment Costs]]
-* [[Modifying the Lapis Cost]]
+* [[Modifying the Lapis Lazuli Cost]]
