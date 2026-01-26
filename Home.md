@@ -7,3 +7,4 @@ If you require more help with setting up any part of the mod, please [join the D
 
 * [[Modifying Enchantment Costs]]
 * [[Modifying the Lapis Lazuli Cost]]
+* [[Disable an Enchantment]]
