@@ -1,6 +1,6 @@
 Disabling an enchantment will **prevent ancient books from spawning with the enchantment** and it **will not appear in the enchantment table**.
 
-_Technical note: All enchantments in the enchantment registry are automatically added to the list of enabled enchantments by default. This means mods or other datapacks that 'disable' enchantments may not work correctly, unless they remove enchantments from the registry. If you want to disable an enchantment, use the method on this page._
+_Technical note: All enchantments in the enchantment registry are automatically added to the list of enabled enchantments by default. This means mods or other datapacks that 'disable' enchantments may not work correctly. For example, 'Dungeons and Taverns Enchant Disabler' will not work. If you want to disable an enchantment, use the method on this page._
 
 Take a look at [modifying enchantment costs](https://github.com/alfiehanks/Immersive-Enchanting/wiki/Modifying-Enchantment-Costs) first, as the concept is exactly the same.
 
