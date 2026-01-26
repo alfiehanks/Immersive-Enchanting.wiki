@@ -16,6 +16,8 @@ Take a look at [modifying enchantment costs](https://github.com/alfiehanks/Immer
 First, you need to navigate to the correct enchantment cost json file.
 
 ## Enchantment Cost Json
-`{}`
+``` json
+{}
+```
 
-Just put `{}` inside the enchantment cost json file, and this will disable the enchantment. It must only contain `{}`, anything else will not disable the enchantment correctly.
+Simply put `{}` inside the enchantment cost json file, and this will disable the enchantment. It must only contain `{}`. If it contains any other characters, it will not disable the enchantment correctly.
