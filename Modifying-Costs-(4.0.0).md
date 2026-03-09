@@ -111,3 +111,11 @@ The `"item"` field also follows the `namespace:identifier` system, and you can a
         }
       ]
 ```
+
+## Lapis Cost
+
+Lapis cost was previously defined in `lapis_cost.json`, this now uses the item tag `#neoforge:enchanting_fuels` which you can override to add as many fuels as you like.
+
+## Transmute and Replicate Cost
+
+Transmute and replicate use the same cost format as regular enchantment costs. They are at the file paths `enchantment_costs/immersiveenchanting/replicate.json` and `enchantment_costs/immersiveenchanting/transmute.json`
