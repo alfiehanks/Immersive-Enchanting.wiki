@@ -65,6 +65,9 @@ Here is another example using some slightly different JSON properties:
 ### Json Properties
 `"enabled"` - if `false`, the enchantment will **not** appear in the enchanting table GUI and ancient books can **not** spawn with this enchantment on them. (This property is not mandatory - all costs are treated as enabled unless specified as false).
 
+>! Mending is disabled by default! If you want to re-enable mending, you should edit the cost at `./enchantment_costs/minecraft/mending.json` and set `"enabled"` to true.
+
+
 `"levels"` - a list of levels i.e `"1"`, `"2"`, `"3"`. For example, costs in level `"2"` define level 2 of the enchantment, i.e Efficiency II. The amount of levels determines the max enchantment level. You can have more than the default maximum, for example `"6"` will allow Efficiency VI to be obtained in the enchanting table.
 
 `"item"` - an item's in-game ID, such as `"minecraft:cake"` *or* an [item tag](https://minecraft.wiki/w/Tag_(Java_Edition)) such as `"#minecraft:planks"` or `"#c:gems"`
