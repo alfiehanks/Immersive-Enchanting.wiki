@@ -4,3 +4,5 @@ Welcome to the Immersive-Enchanting wiki!
 If you require more help with setting up any part of the mod, please [join the Discord](https://discord.com/invite/fgwBKNhWhe) to get support.
 
 * [Getting Started with Datapacks](Getting-Started-with-Datapacks)
+* [Modify Enchantment Costs](Modify-Enchantment-Costs)
+* [Modify Loot Tables](Modify-Loot-Tables)
