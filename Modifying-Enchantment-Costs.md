@@ -75,7 +75,7 @@ Here is another example using some slightly different JSON properties:
 
 `"any_of"` - can store a list of cost entries (see above for an example). Any of these entries are accepted.
 
-## File Structure
+## Enchantment Costs
 ```
 <datapack name>
 └── data/
