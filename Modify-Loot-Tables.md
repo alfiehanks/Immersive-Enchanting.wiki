@@ -75,6 +75,8 @@ You need to set the `stored_enchantments` data component (or NBT if on Forge 1.2
           "levels": {
             "minecraft:swift_sneak": 1
           }
+        }
+    }
     ],
     "name": "immersiveenchanting:ancient_book",
     "weight": 3
