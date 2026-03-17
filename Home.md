@@ -9,6 +9,6 @@ If you require more help with setting up any part of the mod, please [join the D
 
 ## FAQ
 
-* How do I disable enchantments?
+* How do I disable enchantments? or How do I re-enable mending?
 
-    * Disabling enchantments is done by [modifying enchantment costs.](Modifying-enchantment-costs)
+    * Enabling/Disabling enchantments is done by [modifying enchantment costs.](Modifying-enchantment-costs)
