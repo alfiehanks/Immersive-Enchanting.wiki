@@ -10,4 +10,5 @@ If you require more help with setting up any part of the mod, please [join the D
 ## FAQ
 
 * How do I disable enchantments?
-See [modifying enchantment costs.](Modifying-enchantment-costs)
+
+    * See [modifying enchantment costs.](Modifying-enchantment-costs)
