@@ -5,7 +5,7 @@ If you require more help with setting up any part of the mod, please [join the D
 
 * [Getting Started with Datapacks](Getting-Started-with-Datapacks)
 * [Modify Enchantment Costs](Modifying-Enchantment-Costs)
-* [Modify Loot Tables](Modify-Loot-Tables)
+* [Modify Loot Tables](Loot-Tables-(5.0.0))
 
 ## FAQ
 
