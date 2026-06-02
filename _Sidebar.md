@@ -1,3 +1,2 @@
 # Modpack Developers
-
-# Modders/API Users
+* [Loot Tables](Loot-Tables-(5.0.0))
