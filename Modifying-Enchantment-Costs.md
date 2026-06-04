@@ -2,64 +2,70 @@ Once you have setup your datapack [(see here)](https://github.com/alfiehanks/Imm
 
 ## JSON Format
 
-All costs follow the same JSON format. Below is the default cost file for the fire aspect enchantment.
+All costs follow the same JSON format. Below is an example cost file
 
-##### fire_aspect.json
+
+### efficiency.json
 ```json
 {
-  "enabled": true,
   "levels": {
-    "1": {
-      "item": "minecraft:fire_charge",
-      "amount": 12
-    },
-    "2": {
-      "item": "minecraft:magma_cream",
-      "amount": 8
-    }
+    "1": [{"item_cost": {"item": "minecraft:cake", "count": 1}}],
+    "2": [{"item_cost": {"item": "minecraft:redstone_block", "count": 1}}],
+    "3": [{"item_cost": {"item": "minecraft:glistering_melon_slice", "count": 1}}],
+    "4": [{"item_cost": {"item": "minecraft:rabbit_foot", "count": 1}}],
+    "5": [{"item_cost": {"item": "minecraft:dragon_breath", "count": 1}}]
   }
 }
 ```
 
-Here is another example using some slightly different JSON properties:
-##### efficiency.json
+
+### example_cost.json
+
 ```json
 {
   "enabled": true,
   "levels": {
-    "1": {
-      "item": "#c:gems",
-      "amount": 1,
-      "xp_levels": 1
-    },
-    "2": {
-      "any_of": [
-        {
-          "item": "minecraft:redstone_block",
-          "amount": 8
-          "xp_levels": 2
-        },
-        {
-          "item": "minecraft:lapis_block",
-          "amount": 16
-          "xp_levels": 3
+    "1": [
+      {
+        "item_cost": {
+          "item": "minecraft:diamond", //Single item cost
+          "count": 2
         }
-      ]
-    },
-    "3": {
-      "item": "minecraft:glistering_melon_slice",
-      "amount": 16
-    },
-    "4": {
-      "item": "minecraft:rabbit_foot",
-      "amount": 1
-    },
-    "5": {
-      "item": "minecraft:dragon_breath",
-      "amount": 8
-    }
+      }
+    ],
+    "2": [
+      {
+        "item_cost": {
+          "items": ["minecraft:diamond", "minecraft:emerald"], //Multiple item cost
+          "count": 3
+        }
+      }
+    ],
+    "3": [
+      {
+        "item_cost": {
+          "tag": "c:gems", //An item tag
+          "count": 4
+        },
+        "xp_levels": 5 //Xp levels
+      }
+    ],
+    "4": [
+      {
+        "item_cost": {
+          "item": "minecraft:potion",
+          "count": 1,
+          "components": { //Data components!
+            "minecraft:potion_contents": {
+              "potion": "minecraft:strength"
+            }
+          }
+        }
+      }
+    ]
   }
 }
+
 ```
 
 ### Json Properties
@@ -70,13 +76,17 @@ Here is another example using some slightly different JSON properties:
 
 `"levels"` - a list of levels i.e `"1"`, `"2"`, `"3"`. For example, costs in level `"2"` define level 2 of the enchantment, i.e Efficiency II. The amount of levels determines the max enchantment level. You can have more than the default maximum, for example `"6"` will allow Efficiency VI to be obtained in the enchanting table.
 
-`"item"` - an item's in-game ID, such as `"minecraft:cake"` *or* an [item tag](https://minecraft.wiki/w/Tag_(Java_Edition)) such as `"#minecraft:planks"` or `"#c:gems"`
+`"item"` - an item's in-game ID, such as `"minecraft:cake"`
 
-`"amount"` - the amount of the item/item tag that is required.
+`"items"` - a list of items
+
+`"tag"` - an [item tag](https://minecraft.wiki/w/Tag_(Java_Edition)) such as `"minecraft:planks"` or `"c:gems"`
+
+`"count"` - the amount of the item/item tag that is required.
 
 `"xp_levels"` - optional field for the number of XP levels required.
 
-`"any_of"` - can store a list of cost entries (see above for an example). Any of these entries are accepted.
+`"components" | "nbt"` - optional field for data components/NBT 
 
 ## Enchantment Costs
 ```
@@ -121,34 +131,8 @@ In vanilla, lapis lazuli is the only valid enchanting fuel. You may want differe
                 └── ...
 ```
 
-These can be edited with the same JSON format as above. They cannot, however, use XP levels.
+These can be edited with the same JSON format as above.
 
-##### enchanting_fuels.json
-```json{
-  "levels": {
-    "1": {
-      "item": "#neoforge:enchanting_fuels",
-      "amount": 1
-    },
-    "2": {
-      "item": "#neoforge:enchanting_fuels",
-      "amount": 2
-    },
-    "3": {
-      "item": "#neoforge:enchanting_fuels",
-      "amount": 3
-    },
-    "4": {
-      "item": "#neoforge:enchanting_fuels",
-      "amount": 4
-    },
-    "5": {
-      "item": "#neoforge:enchanting_fuels",
-      "amount": 5
-    }
-  }
-```
+Valid enchanting fuels are applied across **all enchantments**
 
-Valid enchanting fuels are applied across **all enchantments** (they are not used for transmuting and replicating).
-
-For example, level `"3"` in this file will make every level 3 enchantment (i.e Efficiency III, Unbreaking III) cost **3** items from the `"#neoforge:enchanting_fuels"` tag (which contains lapis lazuli by default).
+For example, level `"3"` in this file will make every level 3 enchantment (i.e Efficiency III, Unbreaking III) use this level `"3"` enchanting fuel cost.
